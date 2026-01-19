@@ -1,0 +1,27 @@
+{
+  "manifest_version": 3,
+  "name": "Grammarly Accept Shortcut",
+  "version": "1.0",
+  "description": "Accept Grammarly suggestions via keyboard",
+  "permissions": ["activeTab", "scripting", "debugger"],
+  "host_permissions": [
+    "https://*.grammarly.com/*"
+  ],
+  "commands": {
+    "accept-grammarly": {
+      "suggested_key": {
+        "default": "Ctrl+Space"
+      },
+      "description": "Accept Grammarly suggestion"
+    },
+    "dismiss-grammarly": {
+      "suggested_key": {
+        "default": "Ctrl+Shift+Space"
+      },
+      "description": "Dismiss Grammarly suggestion"
+    }
+  },
+  "background": {
+    "service_worker": "background.js"
+  }
+}
